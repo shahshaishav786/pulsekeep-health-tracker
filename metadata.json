@@ -1,0 +1,6 @@
+{
+  "name": "PulseKeep Health Tracker",
+  "description": "Smart full-stack mobile health record app with multi-user user ID logins, Gemini-powered blood metrics/medical report analysis, and interactive visual analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
